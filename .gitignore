@@ -1,1 +1,21 @@
+# Google Antigravity (локальные правила и скиллы)
+.agents/
+ANTIGRAVITY_SETUP.md
+
+# Локальная документация и кэш сканера
+gemini_knowledge_*.md
+debug_report.log
 scan_log.txt
+known_good.txt
+xray_temp_*.json
+рабочий цикл.txt
+
+# Бинарники и базы Xray
+xray.exe
+geoip.dat
+geosite.dat
+
+# Python
+__pycache__/
+*.pyc
+.venv/
